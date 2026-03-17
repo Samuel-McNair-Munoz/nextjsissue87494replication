@@ -1,0 +1,15 @@
+{
+   "compilerOptions":{ 
+    "target":"ES2015",
+    "module":"NodeNext",
+    "moduleResolution": "NodeNext",
+    "types":["node"],
+    "declaration": true,
+    "outDir": "dist",
+    "noEmit":false,
+    "rootDir": "src",
+    "strict": true
+  },
+  "include": ["src/**/*.ts"]
+   
+}
